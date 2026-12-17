@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -80 760 250" width="760" height="250" role="img" aria-labelledby="title desc">
+<title id="title">Error handler: 3 nodes</title>
+<desc id="desc">Diagram rendered from the anonymized n8n export. Original node positions and connections; not a screenshot of the editor.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="#64748b"/></marker></defs>
+<rect x="-80" y="-80" width="760" height="250" fill="#0f172a"/>
+<text x="-56" y="-50" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Error handler: 3 nodes</text>
+<path d="M 146 35 C 201 35, 165 35, 220 35" fill="none" stroke="#64748b" stroke-width="2" opacity="0.65" marker-end="url(#arrow)"/>
+<path d="M 366 35 C 421 35, 385 35, 440 35" fill="none" stroke="#64748b" stroke-width="2" opacity="0.65" marker-end="url(#arrow)"/>
+<g><title>Error Trigger</title><rect x="0" y="0" width="146" height="70" rx="9" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+<text x="9" y="17" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#f87171">ERROR</text>
+<text x="9" y="32" font-family="Arial,sans-serif" font-size="11" fill="#f8fafc">Error Trigger</text>
+</g>
+<g><title>Preparar mensaje error</title><rect x="220" y="0" width="146" height="70" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="229" y="17" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#fbbf24">CODE</text>
+<text x="229" y="32" font-family="Arial,sans-serif" font-size="11" fill="#f8fafc">Preparar mensaje error</text>
+</g>
+<g><title>Avisar por Telegram</title><rect x="440" y="0" width="146" height="70" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="449" y="17" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#38bdf8">MESSAGE</text>
+<text x="449" y="32" font-family="Arial,sans-serif" font-size="11" fill="#f8fafc">Avisar por Telegram</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+services:
+  document-service:
+    build: ./services/document-service
+    restart: unless-stopped
+    environment:
+      BATCHFLOW_HOLIDAYS_JSON: ${BATCHFLOW_HOLIDAYS_JSON:?Configure a private test calendar}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+  mail-service:
+    build: ./services/mail-service
+    restart: unless-stopped
+    environment:
+      EWS_SERVER: ${EWS_SERVER:-mail.example.invalid}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

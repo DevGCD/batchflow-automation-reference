@@ -1,0 +1,91 @@
+# Operacion, datos reales, respaldos y documentacion interna
+/Batches/
+/PRUEBA/
+/Documentos/
+**/[Tt]racker*/
+*[Tt]racker*.xls*
+*[Bb]ackup*
+*[Rr]espaldo*
+
+# Excel, documentos de planta y archivos comprimidos
+*.[xX][lL][sS]*
+*.csv
+*.ods
+*.pdf
+*.doc
+*.docx
+*.zip
+*.7z
+*.rar
+
+# Certificados y claves privadas
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+.ssh/
+.aws/
+.azure/
+
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secrets*.json
+.agents/
+.codex/
+.local/
+
+# Imagenes privadas: las capturas publicas se habilitan una a una
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[sS][vV][gG]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.ico
+
+# Python y herramientas locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.vscode/
+.idea/
+*.log
+*.sqlite*
+*.db
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# Local runtime configuration and historical copies
+/bridge/config.json
+/bridge/.local/
+/bridge/backups/
+*.bak*
+
+# Reviewed public workflow diagrams
+!/docs/images/workflow-detail-1.svg
+!/docs/images/workflow-detail-2.svg
+!/docs/images/workflow-detail-3.svg
+!/docs/images/workflow-detail-4.svg
+!/docs/images/workflow-errors.svg
+!/docs/images/workflow-overview.svg

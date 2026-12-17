@@ -1,0 +1,585 @@
+[
+  {
+    "sourceReference": "REPLACE_TABLE_1",
+    "name": "lote_activo_batchflow",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "ingredient_a_gal",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "estado",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "parametros_pendientes",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "fecha_apertura",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "fecha_cierre",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "ingredient_b_gal",
+        "type": "string",
+        "index": 7
+      },
+      {
+        "name": "ingredient_c_lb",
+        "type": "string",
+        "index": 8
+      },
+      {
+        "name": "ingredient_d_lb",
+        "type": "string",
+        "index": 9
+      },
+      {
+        "name": "ingredient_e_lb",
+        "type": "string",
+        "index": 10
+      },
+      {
+        "name": "initial_proof",
+        "type": "string",
+        "index": 11
+      },
+      {
+        "name": "tank_number",
+        "type": "string",
+        "index": 12
+      },
+      {
+        "name": "source_batch",
+        "type": "string",
+        "index": 13
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_2",
+    "name": "lecturas_confirmadas_batchflow",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "parametro",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "valor",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "fecha_confirmacion",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "sincronizado",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "confianza",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "operador",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "foto_path",
+        "type": "string",
+        "index": 7
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_3",
+    "name": "eliminaciones_pendientes_batchflow",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "loteId",
+        "type": "string",
+        "index": 2
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_4",
+    "name": "sugerencias_pendientes_batchflow",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "parametro",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "valor",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "confianza",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "razon",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "fecha",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "foto_path",
+        "type": "string",
+        "index": 7
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_6",
+    "name": "sync_tracker_batchflow",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "wg_batch",
+        "type": "number",
+        "index": 1
+      },
+      {
+        "name": "pg_batch",
+        "type": "number",
+        "index": 2
+      },
+      {
+        "name": "cases",
+        "type": "number",
+        "index": 3
+      },
+      {
+        "name": "sincronizado",
+        "type": "string",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_5",
+    "name": "sync_tracker_batchflow_v2",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "wg_batch",
+        "type": "number",
+        "index": 1
+      },
+      {
+        "name": "pg_batch",
+        "type": "number",
+        "index": 2
+      },
+      {
+        "name": "cases",
+        "type": "number",
+        "index": 3
+      },
+      {
+        "name": "abv",
+        "type": "number",
+        "index": 4
+      },
+      {
+        "name": "sg",
+        "type": "number",
+        "index": 5
+      },
+      {
+        "name": "density",
+        "type": "number",
+        "index": 6
+      },
+      {
+        "name": "brix",
+        "type": "number",
+        "index": 7
+      },
+      {
+        "name": "ph",
+        "type": "number",
+        "index": 8
+      },
+      {
+        "name": "sincronizado",
+        "type": "string",
+        "index": 9
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_TABLE_7",
+    "name": "correo_pendiente_batchflow",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "destinatarios",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "asunto",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "cuerpo_html",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "enviado",
+        "type": "string",
+        "index": 4
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_RESOURCE_98",
+    "name": "lote_activo_batchflow_test",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "ingredient_a_gal",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "estado",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "parametros_pendientes",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "fecha_apertura",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "fecha_cierre",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "ingredient_b_gal",
+        "type": "string",
+        "index": 7
+      },
+      {
+        "name": "ingredient_c_lb",
+        "type": "string",
+        "index": 8
+      },
+      {
+        "name": "ingredient_d_lb",
+        "type": "string",
+        "index": 9
+      },
+      {
+        "name": "ingredient_e_lb",
+        "type": "string",
+        "index": 10
+      },
+      {
+        "name": "initial_proof",
+        "type": "string",
+        "index": 11
+      },
+      {
+        "name": "tank_number",
+        "type": "string",
+        "index": 12
+      },
+      {
+        "name": "source_batch",
+        "type": "string",
+        "index": 13
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_RESOURCE_100",
+    "name": "lecturas_confirmadas_batchflow_test",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "parametro",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "valor",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "fecha_confirmacion",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "sincronizado",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "confianza",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "operador",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "foto_path",
+        "type": "string",
+        "index": 7
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_RESOURCE_99",
+    "name": "eliminaciones_pendientes_batchflow_test",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "loteId",
+        "type": "string",
+        "index": 2
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_RESOURCE_101",
+    "name": "sugerencias_pendientes_batchflow_test",
+    "columns": [
+      {
+        "name": "chat_id",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "parametro",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "valor",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "confianza",
+        "type": "string",
+        "index": 4
+      },
+      {
+        "name": "razon",
+        "type": "string",
+        "index": 5
+      },
+      {
+        "name": "fecha",
+        "type": "string",
+        "index": 6
+      },
+      {
+        "name": "foto_path",
+        "type": "string",
+        "index": 7
+      }
+    ]
+  },
+  {
+    "sourceReference": "REPLACE_RESOURCE_102",
+    "name": "sync_tracker_batchflow_test",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "wg_batch",
+        "type": "number",
+        "index": 1
+      },
+      {
+        "name": "pg_batch",
+        "type": "number",
+        "index": 2
+      },
+      {
+        "name": "cases",
+        "type": "number",
+        "index": 3
+      },
+      {
+        "name": "abv",
+        "type": "number",
+        "index": 4
+      },
+      {
+        "name": "sg",
+        "type": "number",
+        "index": 5
+      },
+      {
+        "name": "density",
+        "type": "number",
+        "index": 6
+      },
+      {
+        "name": "brix",
+        "type": "number",
+        "index": 7
+      },
+      {
+        "name": "ph",
+        "type": "number",
+        "index": 8
+      },
+      {
+        "name": "sincronizado",
+        "type": "string",
+        "index": 9
+      }
+    ]
+  },
+  {
+    "sourceReference": "f5bffa93-799a-514c-aaa0-6075f3ac1409",
+    "name": "correo_pendiente_batchflow_test",
+    "columns": [
+      {
+        "name": "batch_number",
+        "type": "string",
+        "index": 0
+      },
+      {
+        "name": "destinatarios",
+        "type": "string",
+        "index": 1
+      },
+      {
+        "name": "asunto",
+        "type": "string",
+        "index": 2
+      },
+      {
+        "name": "cuerpo_html",
+        "type": "string",
+        "index": 3
+      },
+      {
+        "name": "enviado",
+        "type": "string",
+        "index": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "n8n_api_url": "https://automation.example.invalid/api/v1",
+  "sync_table_id": "REPLACE_TABLE_5",
+  "lote_table_id": "REPLACE_TABLE_1",
+  "tracker_path": "C:/private-data/production-tracker.xlsx",
+  "backup_dir": ".local/backups/tracker",
+  "backup_keep": 30,
+  "lock_retries": 6,
+  "lock_retry_seconds": 20,
+  "workflow_id": "REPLACE_WORKFLOW_ID",
+  "data_table_ids": {
+    "lote_activo_batchflow": "REPLACE_TABLE_1",
+    "lecturas_confirmadas_batchflow": "REPLACE_TABLE_2",
+    "eliminaciones_pendientes_batchflow": "REPLACE_TABLE_3",
+    "sugerencias_pendientes_batchflow": "REPLACE_TABLE_4",
+    "sync_tracker_batchflow_v2": "REPLACE_TABLE_5",
+    "sync_tracker_batchflow": "REPLACE_TABLE_6",
+    "correo_pendiente_batchflow": "REPLACE_TABLE_7"
+  },
+  "n8n_backup_dir": ".local/backups/n8n",
+  "n8n_backup_keep": 30,
+  "tracker_backup_dir_onedrive": ""
+}
